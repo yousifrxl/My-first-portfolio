@@ -1,19 +1,27 @@
-JavaScript (client-side)
-•	Runs in the user’s browser.
-•	Can interact with the page instantly: change text, colors, animations, respond to clicks, hover, typing, etc.
-•	Example: Clicking a button and showing a hidden message without reloading the page.
-________________________________________
-PHP (server-side)
-•	Runs on the server before the page is sent to the user.
-•	Can generate HTML, work with databases, process forms, handle logic, etc.
-•	Example: Submitting a form, saving data to a database, or creating a webpage dynamically.
+Q1: Client-side vs. Server-side
+
+Server-side: Code that runs on the web server before sending the page to the user.
+
+Client-side: Code that runs in the user’s browser on their computer or phone, interacting directly with the user.
 
 
+Q2: Role of HTML, CSS, and JavaScript in Web Development
 
-HTML (Structure)
-HTML is the skeleton of your webpage — it defines what’s on the page (like text, buttons, images, etc.).
+HTML (Structure): Builds the structure of the page, like headings, paragraphs, images, and links.
 
-CSS is the design layer — it controls how the page looks (colors, layouts, fonts, etc.).
+CSS (Style & Design): Controls the appearance of the page, including colors, fonts, layouts, and animations.
 
-JavaScript adds interactivity — it controls what happens when users interact with your page (like clicking, typing, animations, etc.).
+JavaScript (Interactivity & Logic): Adds interactivity and functionality, making the page respond to user actions.
 
+
+Q3: Folder Structure and Its Purpose
+
+The folder structure is the organization of website files in a clear hierarchy.
+
+Its purposes:
+
+Keeps files organized and easy to find.
+
+Makes the website easier to update, debug, and share.
+
+Helps the browser locate files properly and link them to the page.
