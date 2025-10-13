@@ -1,0 +1,14 @@
+
+My name is Yousif 4809, and my team (AHMED-4834 , MOHAMED-4909 , AYA-4834)
+
+
+-I worked on a project called "My Portfolio". Each member created their own version of the project on their personal laptop.
+
+-In the first week, I installed VS Code and set up GitHub.
+
+-In the second week, I created a personal portfolio website consisting of three pages. The website includes an introduction about myself, a section that shows my skills,
+and another section explaining how people can contact me.
+
+-By the third week, I completed the project successfully.
+
+I also needed help from my team with a few things, such as how to install GitHub and some other technical steps.
